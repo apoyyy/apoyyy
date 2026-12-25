@@ -1,3 +1,21 @@
+<!-- HERO PROFILE CARD -->
+<p align="center">
+  <a href="https://fizzdev.vercel.app/">
+    <img src="./assets/hero-card.png" width="100%" alt="Khalifah Ayu" />
+  </a>
+</p>
+
+<div align="center">
+  <a href="https://fizzdev.vercel.app/">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=FB923C&center=true&vCenter=true&width=520&lines=Flutter+%26+Dart+Mobile+Developer;Laravel+%26+Full-Stack+Web+Developer;Building+Real-World+Projects;Always+Learning+%26+Improving" alt="Typing SVG" />
+  </a>
+
+  <p>
+    <img src="https://komarev.com/ghpvc/?username=apoyyy&label=Views&color=c2410c&style=flat-square" alt="Profile Views" />
+    <img src="https://img.shields.io/github/followers/apoyyy?label=Followers&style=flat-square&color=c2410c&labelColor=161b22" alt="Followers" />
+  </p>
+</div>
+
 <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=apoyyy"><picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-device?username=apoyyy&mode=light&v=2026-11-11" />
   <img src="https://www.gitskins.com/api/section/pet-device?username=apoyyy&mode=dark&v=2026-11-11" width="100%" alt="Khalifah Ayu's code pet" />
